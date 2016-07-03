@@ -2,7 +2,7 @@
 ==Project status==
 
 ==Boards==
-[[MsxArmMainBoard]]
+[[MsxArmMainBoard]] <br>
 [[MsxArmBreakouBoard]]
 
 ==Open source designs==
