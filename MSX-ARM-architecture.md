@@ -1,3 +1,4 @@
+<nowiki>
               +------------------+            +-----------------------+
               |      ARM         |            |     Application:      |
               |  CORTEX M4 or M7 |        |---|  MSX LUA interpreter  |
@@ -36,3 +37,4 @@
 	      +-----------------------------+
 	      |  Your existing slot expander |
 	      +-----------------------------+
+</nowiki>
