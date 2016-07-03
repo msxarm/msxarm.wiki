@@ -1,5 +1,5 @@
 
-[[MotherBoard]]
+[[MsxArmBoard]]
 
 ==Videos==
 Running MSX LUA on MSX-ARM "slave mode": https://www.youtube.com/watch?v=bEIdZhM_kcA <br>
