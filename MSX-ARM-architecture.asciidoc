@@ -25,7 +25,7 @@
                        |------------------------|--------------------------|
                        |
      [--------original primary slot #1------]   "south bridge" = one of the classic MSX slots 
-                       | <br>
+                       |
 	    +---------------------------------+ 
 	    | Your existing MSX 1/2/2+/Turbo R| 
 	    +---------------------------------+
