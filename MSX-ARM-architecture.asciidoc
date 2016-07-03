@@ -11,10 +11,10 @@
 | 32MB |      |    protection unit    |-------|  coded in ARM assembly   |
 |------|      |         MPU           |       |  80Mhz on Cortex M7      |
    |          +-----------------------+       +--------------------------|
-   |                   |                                                                |-------------------|
-   |                   |                                                                |    Wishbobe       |
-   |- [----- "North bridge" internal open WISHBONE bus -------]  -----------------------| PS/2 KB controller|
-                       |                                                                |-------------------| 
+   |                   |                                                                
+   |                   |                                                                
+   |- [----- "North bridge" internal open WISHBONE bus -------]  
+                       |                                                               
 	               |
                        |------------------------|--------------------------|
                        |                        |                          |
