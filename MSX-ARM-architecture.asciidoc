@@ -7,12 +7,12 @@
                        |                  |
                        |                  |
 |------|      +-----------------------|   |   +--------------------------+
-| RAM  |      | ARM memory protection |   |   |  Z80/R800 processor      |
-| 32MB |      |    unit               |-------|  coded in ARM assembly   |
-|------|      |      MPU              |       |  80Mhz on Cortex M7      |
+| RAM  |      |      ARM memory       |   |   |  Z80/R800 processor      |
+| 32MB |      |    protection unit    |-------|  coded in ARM assembly   |
+|------|      |         MPU           |       |  80Mhz on Cortex M7      |
    |          +-----------------------+       +--------------------------|
    |                   |                                                                |-------------------|
-   |                   |                                                                | Wishbobe          |
+   |                   |                                                                |    Wishbobe       |
    |- [----- "North bridge" internal open WISHBONE bus -------]  -----------------------| PS/2 KB controller|
                        |                                                                |-------------------| 
 	               |
@@ -26,13 +26,13 @@
                        |
      [--------original primary slot #1------]   "south bridge" = one of the classic MSX slots 
                        |
-	    +---------------------------------+ 
-	    | Your existing MSX 1/2/2+/Turbo R| 
-	    +---------------------------------+
+      +---------------------------------+ 
+      | Your existing MSX 1/2/2+/Turbo R| 
+      +---------------------------------+
                        |
      [--------original primary slot #2--------]  
                        |
                        |
-	      +-----------------------------+
-	      | Your existing slot expander |
-	      +-----------------------------+
+	    +-----------------------------+   
+            | Your existing slot expander |
+	    +-----------------------------+
