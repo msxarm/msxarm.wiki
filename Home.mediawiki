@@ -3,13 +3,13 @@
 
 [[MsxArmBoard]]
 
+==Open source designs==
+
 ==Videos==
 MSX-ARM running on prototype: https://www.youtube.com/watch?v=MUvQb8imbGE         <br>
 Running MSX LUA on MSX-ARM simulator: https://www.youtube.com/watch?v=bEIdZhM_kcA <br>
 MSX-ARM board preview: https://www.youtube.com/watch?v=J8eAkpXLVP0                <br>
 MSX-ARM simulator & SDK suite : https://www.youtube.com/watch?v=bEIdZhM_kcA 
-
-
 
 ==Links==
 
