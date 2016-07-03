@@ -15,7 +15,7 @@ MSX-ARM running on prototype: https://www.youtube.com/watch?v=MUvQb8imbGE       
 Running MSX LUA on MSX-ARM simulator: https://www.youtube.com/watch?v=bEIdZhM_kcA <br>
 MSX-ARM board preview: https://www.youtube.com/watch?v=J8eAkpXLVP0                <br>
 MSX-ARM simulator & SDK suite : https://www.youtube.com/watch?v=bEIdZhM_kcA       <br>
-Running the MSX-ARM simulator on MSX-1 Gradiente on turbo mode (Z80/R800 at 80Mhz) VERY SOON
+Running the MSX-ARM simulator on MSX-1 Gradiente on turbo mode (Z80/R800 at 80Mhz) + 4MB mapper VERY SOON
 
 ==Links==
 
