@@ -1,12 +1,11 @@
-<nowiki>
-              +------------------+            +-----------------------+ 
-              |      ARM         |            |     Application:      |
-              |  CORTEX M4 or M7 |        |---|  MSX LUA interpreter  |
-              |      CPU         |        |   |                       |
-              +------------------+        |   +-----------------------|
-                       |                  | 
-                       |                  |
-                       |                  | </nowiki>
+              +------------------+            +-----------------------+<br>
+              |      ARM         |            |     Application:      |<br>
+              |  CORTEX M4 or M7 |        |---|  MSX LUA interpreter  |<br>
+              |      CPU         |        |   |                       |<br>
+              +------------------+        |   +-----------------------|<br>
+                       |                  |<br>
+                       |                  |<br>
+                       |                  |<br> 
 |------|      +-----------------------|   |   +--------------------------+ <br>
 | RAM  |      | ARM memory protection |   |   |  Z80/R800 processor      | <br>
 | 32MB |      |    unit               |-------|  coded in ARM assembly   | <br>
