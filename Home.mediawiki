@@ -3,8 +3,8 @@
 [[TODO list]]
 
 ==Boards==
-[[MsxArmMainBoard]] <br>
-[[MsxArmBreakouBoard]] Open source <br>
+[[MsxArm mainboard]] <br>
+[[MsxArm breakout board]] Open source <br>
 
 ==Videos==
 MSX-ARM running on prototype: https://www.youtube.com/watch?v=MUvQb8imbGE         <br>
