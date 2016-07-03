@@ -1,5 +1,5 @@
 ==What it is==
-A MSX 1/2/2+/TurboR cartridge Z80/R800 processor 80Mhz accelerator based on ARM Cortex M7 processor
+Essentially it's MSX 1/2/2+/TurboR cartridge Z80/R800 processor 80Mhz accelerator based on ARM Cortex M7 processor.There is a [[MSX-ARM LUA interperter]] totally integrated with MSX
 
 See [[MSX-ARM architecture]]
 
